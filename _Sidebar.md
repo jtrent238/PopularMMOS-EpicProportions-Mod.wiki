@@ -1,6 +1,7 @@
 #### Items
 * [Gem Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Gem-Of-Epic-Proportions)
 * [Jen Ingot](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen-Ingot)
+* [Jen's Lips](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/jen's-Lips)
 * [Pat Ingot](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Pat-Ingot)
 
 #### Mobs
