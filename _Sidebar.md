@@ -1,4 +1,7 @@
 #### Items
+* [FuriousDestroyer's Arrow](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Arrpw)
+* [FuriousDestroyer's Axe](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Axe)
+* [FuriousDestroyer's Bow](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Bow)
 * [FuriousDestroyer's Ingot](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Ingot)
 * [FuriousDestroyer's Sword](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Sword)
 * [SuperGirlyGamer's Sword](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Sword)
