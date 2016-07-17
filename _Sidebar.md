@@ -13,7 +13,6 @@
 * [FuriousDestroyer's Shovel](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Shovel)
 * [FuriousDestroyer's Hoe](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Hoe)
 * [FuriousDestroyer's Armor](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Armor)
-* [FuriousDestroyer's Super Armor](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Super-Armor)
 
 # SuperGirlyGamer
 * [Jen (SuperGirlyGamer)](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen)
