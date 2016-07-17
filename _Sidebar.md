@@ -1,10 +1,10 @@
 #### Items
-* [FuriousDestroyer's Ingot](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Pat-Ingot)
+* [FuriousDestroyer's Ingot](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Ingot)
 * [FuriousDestroyer's Sword](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Sword)
 * [SuperGirlyGamer's Sword](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Sword)
 * [Gem Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Gem-Of-Epic-Proportions)
 * [Jen's Lips](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/jen's-Lips)
-* [SuperGirlyGamer's Ingot](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen-Ingot)
+* [SuperGirlyGamer's Ingot](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Ingot)
 
 #### Blocks
 * [Fart Bomb](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Fart-Bomb)
