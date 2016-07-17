@@ -1,5 +1,4 @@
-# FuriousDestroyer
-* [Pat (FuriousDestroyer)](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Pat)
+# [FuriousDestroyer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Pat-(FuriousDestroyer))
 * [FuriousDestroyer's Ingot](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Ingot)
 * [FuriousDestroyer's Bow](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Bow)
 * [FuriousDestroyer's Sword](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Sword)
@@ -14,8 +13,7 @@
 * [FuriousDestroyer's Hoe](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Hoe)
 * [FuriousDestroyer's Armor](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Armor)
 
-# SuperGirlyGamer
-* [Jen (SuperGirlyGamer)](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen)
+# [SuperGirlyGamer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen-(SuperGirlyGamer))
 * [SuperGirlyGamer's Ingot](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Ingot)
 * [SuperGirlyGamer's Arrow](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Arrpw)
 * [SuperGirlyGamer's Bow](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Bow)
