@@ -1,5 +1,5 @@
 > * [Normal Armor](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Armor#normal-armor)
-> * [Upgraded Armor]()
+> * [Upgraded Armor](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Armor#upgraded-armor)
 
 #Normal Armor
 
