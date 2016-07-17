@@ -9,6 +9,11 @@
 * [FuriousDestroyer's Block](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Block)
 * [FuriousDestroyer Ore](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer-Ore)
 * [FuriousDestroyer TNT](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer-TNT)
+* [FuriousDestroyer's Staff](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Staff)
+* [FuriousDestroyer's Shovel](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Shovel)
+* [FuriousDestroyer's Hoe](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Hoe)
+* [FuriousDestroyer's Armor](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Armor)
+* [FuriousDestroyer's Super Armor](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Super-Armor)
 
 # SuperGirlyGamer
 * [Jen (SuperGirlyGamer)](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen)
@@ -20,9 +25,16 @@
 * [SuperGirlyGamer's PickAxe](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-PickAxe)
 * [SuperGirlyGamer's Block](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Block)
 * [SuperGirlyGamer Ore](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer-Ore)
+* [Jen's Lips](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/jen's-Lips)
+* [SuperGirlyGamer's Staff](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Staff)
+* [SuperGirlyGamer's Shovel](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Shovel)
+* [SuperGirlyGamer's Hoe](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Hoe)
+* [SuperGirlyGamer's Armor](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Armor)
+* [SuperGirlyGamer's Super Armor](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Super-Armor)
 
 # Misc
 * [Captain Cookie](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Captain-Cookie)
 * [Captian Cookie Little](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Captain-Cookie-Little)
 * [Fred 2.0](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Fred-2.0)
 * [Ninja Master](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Ninja-Master)
+* [Candy Man](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Candy-Man)
