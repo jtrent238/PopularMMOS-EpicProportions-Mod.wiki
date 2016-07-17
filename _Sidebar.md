@@ -11,11 +11,12 @@
 * [FuriousDestroyer's Block](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Block)
 * [SuperGirlyGamer's Block](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Block)
 * [FuriousDestroyer Ore](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer-Ore)
+* [FuriousDestroyer TNT](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer-TNT)
 * [SuperGirlyGamer Ore](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer-Ore)
 
 #### Mobs
 * [Captain Cookie](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Captain-Cookie)
-* [Captian Cookie Litte](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Captain-Cookie-Little)
+* [Captian Cookie Little](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Captain-Cookie-Little)
 * [Fred 2.0](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Fred-2.0)
 * [Jen (SuperGirlyGamer)](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen)
 * [Ninja Master](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Ninja-Master)
