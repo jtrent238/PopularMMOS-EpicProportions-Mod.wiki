@@ -1,3 +1,6 @@
+> [Normal Armor](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer%27s-Armor/_edit)
+> [Upgraded Armor]()
+
 #Normal Armor
 
 ### Helment
