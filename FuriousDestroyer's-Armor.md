@@ -1,4 +1,4 @@
-#FuriousDestroyer's Armor
+#Normal Armor
 
 ### Helment
 ![](http://puu.sh/q4aLr/b20f5a1b03.png)
