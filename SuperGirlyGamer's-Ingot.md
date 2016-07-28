@@ -1,1 +1,2 @@
 This is dropped by [SuperGirlyGamer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen-(SuperGirlyGamer)), and is used in most crafting recipes for [SuperGirlyGamer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen-(SuperGirlyGamer)).
+![](http://puu.sh/qhJZ9/05c7250826.png)
