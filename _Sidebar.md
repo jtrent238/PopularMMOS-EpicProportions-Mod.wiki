@@ -35,3 +35,4 @@
 * [Fred 2.0](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Fred-2.0)
 * [Ninja Master](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Ninja-Master)
 * [Candy Man](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Candy-Man)
+* [Birthday Present](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Birthday-Present)
