@@ -1,1 +1,3 @@
+Captain Cookie, is a bossy captain that orders Pat and Jen to do his work or send them on quests. He first appeared in Season 8 of the Epic Proportions. During Pat and Jen's Lucky Block Race series, he states that in the future, he becomes king of Earth. He has also made a recent appearance in The Crafting Dead. [Source](http://youtube.wikia.com/wiki/PopularMMOs)
+
 ![](http://static.planetminecraft.com/files/resource_media/screenshot/1627/2016-07-10_17020610333706.png)
