@@ -30,9 +30,18 @@
 * [SuperGirlyGamer's Super Armor](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Super-Armor)
 
 # Misc
+
+#### Mobs
+
 * [Captain Cookie](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Captain-Cookie)
 * [Captian Cookie Little](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Captain-Cookie-Little)
 * [Fred 2.0](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Fred-2.0)
 * [Ninja Master](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Ninja-Master)
 * [Candy Man](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Candy-Man)
+
+#### Items
 * [Birthday Present](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Birthday-Present)
+
+#### Blocks
+* [Birthday Present](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Birthday-Present)
+* [Fart Bomb](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Fart-Bomb)
