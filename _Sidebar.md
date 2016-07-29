@@ -30,6 +30,7 @@
 * [SuperGirlyGamer's Super Armor](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Super-Armor)
 
 # Misc
+* [Mod Showcases](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Mod Showcases)
 
 #### Mobs
 
