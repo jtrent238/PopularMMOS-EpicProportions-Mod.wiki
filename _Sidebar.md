@@ -48,3 +48,6 @@
 #### Blocks
 * [Birthday Present](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Birthday-Present)
 * [Fart Bomb](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Fart-Bomb)
+
+#### Structures
+* [House Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/House-Of-Epic-Proportions)
