@@ -7,7 +7,7 @@ There is an addon to the luckyblock mod that uses this mod and it is:
 
 I am working very hard on this mod making all the textures, models ,editing and cliping sounds for this it is so much work it would be much appreciated if you would diamond and share this mod .
 
-Wiki Contributors:
+Wiki Writers:
 * [Your Name Here]() 
 * [Your Name Here]() 
 * [Your Name Here]() 
