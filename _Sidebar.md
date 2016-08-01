@@ -41,6 +41,7 @@
 * [Ninja Master](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Ninja-Master)
 * [Kitty](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Kitty)
 * [Sparky](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Sparky)
+* [Villager Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Villager-Of-Epic-Proportions)
 
 #### Items
 * [Birthday Present](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Birthday-Present)
