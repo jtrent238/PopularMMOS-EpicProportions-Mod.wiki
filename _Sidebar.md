@@ -27,7 +27,7 @@
 * [SuperGirlyGamer's Shovel](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Shovel)
 * [SuperGirlyGamer's Hoe](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Hoe)
 * [SuperGirlyGamer's Armor](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Armor)
-* [SuperGirlyGamer's Super Armor](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Super-Armor)
+
 
 # Misc
 * [Mod Showcases](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Mod-Showcases)
