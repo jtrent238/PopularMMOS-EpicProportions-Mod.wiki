@@ -1,4 +1,4 @@
-Welcome to the PopularMMOS-EpicProportions-Mod wiki!
+Welcome to the (unofficial) PopularMMOS-EpicProportions-Mod wiki!
 
 This is a mod based on PopularMMOS EpicProportions series. 
 
