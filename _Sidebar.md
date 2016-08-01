@@ -53,3 +53,4 @@
 
 #### Structures
 * [House Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/House-Of-Epic-Proportions)
+* [TNT Sword](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/TNT-Sword)
