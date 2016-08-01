@@ -1,4 +1,4 @@
-This is a villager that will trade for items from the mod.
+This is a villager that will trade for items from the mod. Currently the only way to get [Sword Of EpicProportions Part 1](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Sword-Of-EpicProportions-Part-1)
 
 ## Current Texture
 ![](http://puu.sh/qloJ2/42b09aa68b.png)
