@@ -1,6 +1,6 @@
 
 #Normal Armor
-[Helm](http://puu.sh/qoUZu/ce7e54eeff.png) [Chest](http://puu.sh/qoUOE/af4ff763a0.png) [Leggs](http://puu.sh/qoUQ6/ca7915cad8.png) [Boots](http://puu.sh/qoURa/ce0981a779.png)
+![Helm](http://puu.sh/qoVf4/205b9ecbc8.png) ![Chest](http://puu.sh/qoVgu/563fe47540.png) ![Leggs](http://puu.sh/qoVhS/9f3eb31f05.png) ![Boots](http://puu.sh/qoVjc/ab01cb9855.png)
 
 ### Helment
 ![](http://puu.sh/q4aLr/b20f5a1b03.png)
@@ -15,6 +15,7 @@
 ![](http://puu.sh/q4aT2/431778f325.png)
 
 # Upgraded Armor
+![Helm](http://puu.sh/qoVmz/84666f7ab0.png) ![Chest](http://puu.sh/qoVo5/402328fa77.png) ![Leggs](http://puu.sh/qoVp0/d88d56b05f.png) ![Boots](http://puu.sh/qoVpL/53e5d1262e.png)
 
 ### Upgraded Helment
 ![](http://puu.sh/q4aX4/d6d20a32a0.png)
