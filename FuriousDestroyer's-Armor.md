@@ -1,6 +1,6 @@
 
 #Normal Armor
-[Helm](http://puu.sh/q4b3s/b31f05e7d1.png) [Chest](http://puu.sh/qoUOE/af4ff763a0.png) [Leggs](http://puu.sh/qoUQ6/ca7915cad8.png) [Boots](http://puu.sh/qoURa/ce0981a779.png)
+[Helm](http://puu.sh/qoUZu/ce7e54eeff.png) [Chest](http://puu.sh/qoUOE/af4ff763a0.png) [Leggs](http://puu.sh/qoUQ6/ca7915cad8.png) [Boots](http://puu.sh/qoURa/ce0981a779.png)
 
 ### Helment
 ![](http://puu.sh/q4aLr/b20f5a1b03.png)
