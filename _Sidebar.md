@@ -31,7 +31,7 @@
 
 # Misc
 * [Mod Showcases](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Mod-Showcases)
-
+* [Language File](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Language-File)
 #### Mobs
 
 * [Candy Man](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Candy-Man)
