@@ -31,6 +31,7 @@
 
 # Misc
 * [Mod Showcases](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Mod-Showcases)
+* [Config File](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Config-File)
 * [Language File](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Language-File)
 
 #### Mobs
