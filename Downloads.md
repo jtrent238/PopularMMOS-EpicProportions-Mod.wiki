@@ -20,7 +20,7 @@
             <td>208 KB</td>
             <td>NO</td>
             <td>
-                <a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/download/1.0.0.0/epicproportionsmod-1.0.0.0.jar">Download</a>
+                <a href="http://bit.ly/2baOaAj">Download</a>
             </td>
         </tr>
         <tr>
@@ -31,7 +31,7 @@
             <td>4.03 MB</td>
             <td>NO</td>
             <td>
-                <a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/download/1.0.1.0/epicproportionsmod-1.0.1.0.jar">Download</a>
+                <a href="http://bit.ly/2b2A7ep">Download</a>
             </td>
         </tr>
         <tr>
@@ -42,7 +42,7 @@
             <td>4.06 MB</td>
             <td>NO</td>
             <td>
-                <a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/download/1.0.1.1/epicproportionsmod-1.0.1.1.jar">Download</a>
+                <a href="http://bit.ly/2aXADbB">Download</a>
             </td>
         </tr>
         <tr>
@@ -53,7 +53,7 @@
             <td>4.07 MB</td>
             <td>NO</td>
             <td>
-                <a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/download/1.0.2.1/epicproportionsmod-1.0.2.1.jar">Download</a>
+                <a href="http://bit.ly/2b2zSjx">Download</a>
             </td>
         </tr>
         <tr>
@@ -64,7 +64,7 @@
             <td>4.13 MB</td>
             <td>NO</td>
             <td>
-                <a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/download/1.0.3.1/epicproportionsmod-1.0.3.1.jar">Download</a>
+                <a href="http://bit.ly/2blBbfw">Download</a>
             </td>
         </tr>
         <tr>
@@ -75,7 +75,7 @@
             <td>4.27 MB</td>
             <td>NO</td>
             <td>
-                <a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/download/1.0.4.1/epicproportionsmod-1.0.4.1.jar">Download</a>
+                <a href="http://bit.ly/2aT1Qks">Download</a>
             </td>
         </tr>
         <tr>
@@ -86,7 +86,7 @@
             <td>4.27 MB</td>
             <td>NO</td>
             <td>
-                <a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/download/1.0.5.1/epicproportionsmod-1.0.5.1.jar">Download</a>
+                <a href="http://bit.ly/2blsGT3">Download</a>
             </td>
         </tr>
                 <tr>
@@ -97,7 +97,7 @@
             <td>4.29 MB</td>
             <td>NO</td>
             <td>
-                <a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/download/1.0.5.2/epicproportionsmod-1.0.5.2.jar">Download</a>
+                <a href="http://bit.ly/2aYsxFY">Download</a>
             </td>
         </tr>
                 <tr>
@@ -108,7 +108,7 @@
             <td>4.43 MB</td>
             <td>NO</td>
             <td>
-                <a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/download/1.0.6.2/epicproportionsmod-1.0.6.2.jar">Download</a>
+                <a href="http://bit.ly/2byHugp">Download</a>
             </td>
         </tr>
                 <tr>
@@ -119,7 +119,7 @@
             <td>4.74 MB</td>
             <td>NO</td>
             <td>
-                <a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/download/1.0.6.3/epicproportionsmod-1.0.6.3.jar">Download</a>
+                <a href="http://bit.ly/2bgse4c">Download</a>
             </td>
         </tr>
                 <tr>
@@ -130,7 +130,7 @@
             <td>4.51 MB</td>
             <td>NO</td>
             <td>
-                <a href="LINK">Download</a>
+                <a href="http://bit.ly/2blsLpN">Download</a>
             </td>
         </tr>
                 <tr>
@@ -141,7 +141,7 @@
             <td>5.12 MB</td>
             <td>YES</td>
             <td>
-                <a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/download/1.0.6.4/epicproportionsmod-1.0.6.4.jar">Download</a>
+                <a href="http://bit.ly/2blsLpN">Download</a>
             </td>
         </tr>
                 <tr>
