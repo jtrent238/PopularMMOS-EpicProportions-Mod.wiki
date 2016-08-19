@@ -72,11 +72,5 @@ The items in this table is what can be dropped by the present, The number is the
     <td class="tg-yw4l">0</td>
     <td class="tg-yw4l">10%</td>
   </tr>
-  <tr>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-  </tr>
 </table>
 
