@@ -5,72 +5,66 @@ This item is not craftable, it can only be obtained from [naturally generated ch
 
 ### Drop Table
 The items in this table is what can be dropped by the present, The number is the maximum of that item dropped.
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg .tg-yw4l{vertical-align:top}
-</style>
-<table class="tg">
+<table>
   <tr>
-    <th class="tg-yw4l"></th>
-    <th class="tg-yw4l">Max drops</th>
-    <th class="tg-yw4l">Min Drops</th>
-    <th class="tg-yw4l">Rareity </th>
+    <th></th>
+    <th>Max drops</th>
+    <th>Min Drops</th>
+    <th>Rareity </th>
   </tr>
   <tr>
-    <td class="tg-yw4l">Gold Ingot</td>
-    <td class="tg-yw4l">2</td>
-    <td class="tg-yw4l">1</td>
-    <td class="tg-yw4l">100%</td>
+    <td>Gold Ingot</td>
+    <td>2</td>
+    <td>1</td>
+    <td>100%</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Coal</td>
-    <td class="tg-yw4l">3</td>
-    <td class="tg-yw4l">1</td>
-    <td class="tg-yw4l">100%</td>
+    <td>Coal</td>
+    <td>3</td>
+    <td>1</td>
+    <td>100%</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Iron Ingot</td>
-    <td class="tg-yw4l">2</td>
-    <td class="tg-yw4l">1</td>
-    <td class="tg-yw4l">100%</td>
+    <td>Iron Ingot</td>
+    <td>2</td>
+    <td>1</td>
+    <td>100%</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">SuperGirlyGamer Ingot</td>
-    <td class="tg-yw4l">1</td>
-    <td class="tg-yw4l">1</td>
-    <td class="tg-yw4l">100%</td>
+    <td>SuperGirlyGamer Ingot</td>
+    <td>1</td>
+    <td>1</td>
+    <td>100%</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Gold Nugget</td>
-    <td class="tg-yw4l">4</td>
-    <td class="tg-yw4l">1</td>
-    <td class="tg-yw4l">100%</td>
+    <td>Gold Nugget</td>
+    <td>4</td>
+    <td>1</td>
+    <td>100%</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Redstone Dust</td>
-    <td class="tg-yw4l">3</td>
-    <td class="tg-yw4l">2</td>
-    <td class="tg-yw4l">100%</td>
+    <td>Redstone Dust</td>
+    <td>3</td>
+    <td>2</td>
+    <td>100%</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">FuriousDestroyer Ingot</td>
-    <td class="tg-yw4l">1</td>
-    <td class="tg-yw4l">1</td>
-    <td class="tg-yw4l">100%</td>
+    <td>FuriousDestroyer Ingot</td>
+    <td>1</td>
+    <td>1</td>
+    <td>100%</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Diamond</td>
-    <td class="tg-yw4l">1</td>
-    <td class="tg-yw4l">0</td>
-    <td class="tg-yw4l">50%</td>
+    <td>Diamond</td>
+    <td>1</td>
+    <td>0</td>
+    <td>50%</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Gold Apple</td>
-    <td class="tg-yw4l">1</td>
-    <td class="tg-yw4l">0</td>
-    <td class="tg-yw4l">10%</td>
+    <td>Gold Apple</td>
+    <td>1</td>
+    <td>0</td>
+    <td>10%</td>
   </tr>
 </table>
 
