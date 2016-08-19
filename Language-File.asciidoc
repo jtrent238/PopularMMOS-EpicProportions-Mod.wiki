@@ -2,7 +2,7 @@ The Language file can be a bit confusing to understand as that not everything is
 
 ***
 
-* https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/master/src/main/resources/assets/epicproportionsmod/lang/en_US.lang/[en_US.lang] | https://raw.githubusercontent.com/jtrent238/PopularMMOS-EpicProportions-Mod/master/src/main/resources/assets/epicproportionsmod/lang/en_US.lang/[Raw]
+* https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/master/src/main/resources/assets/epicproportionsmod/lang/en_US.lang/[en_US.lang] | https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/raw/master/src/main/resources/assets/epicproportionsmod/lang/en_US.lang[Raw]
 
 
 ***
