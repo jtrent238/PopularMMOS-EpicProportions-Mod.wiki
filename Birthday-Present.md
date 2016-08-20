@@ -1,3 +1,5 @@
+![](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/gh-pages/images/item_icons/Birthday%20Present_2.png?raw=true) ![](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/gh-pages/images/item_icons/Birthday%20Present.png?raw=true)
+
 This item is not craftable, it can only be obtained from [naturally generated chests](http://minecraft.gamepedia.com/Chest#Natural_generation). Currently can only be opened in survival and receive drops.
 
 ![](http://puu.sh/qgWJe/44826f13de.png)
