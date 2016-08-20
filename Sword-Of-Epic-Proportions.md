@@ -1,0 +1,14 @@
+![](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/gh-pages/images/item_icons/Sword%20Of%20Epic%20Proportions.png?raw=true)
+
+Sword Of Epic Proportions is crafted from [Sword Of Epic Proportions Part 1](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Sword-Of-Epic-Proportions-Part-1), [Sword Of Epic Proportions Part 2](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Sword-Of-Epic-Proportions-Part-2), and [Sword Of Epic Proportions Part 3](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Sword-Of-Epic-Proportions-Part-3).
+
+![](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/gh-pages/images/ss%20(2016-08-19%20at%2009.36.18).png?raw=true)
+
+Part 1
+![Part 1](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/gh-pages/images/item_icons/Sword%20Of%20Epic%20Proportions%20Part%201.png?raw=true)
+
+Part 2
+![Part 2](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/gh-pages/images/item_icons/Sword%20Of%20Epic%20Proportions%20Part%202.png?raw=true)
+
+Part 3
+![Part 3](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/gh-pages/images/item_icons/Sword%20Of%20Epic%20Proportions%20Part%203.png?raw=true)
