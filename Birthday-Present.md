@@ -68,3 +68,8 @@ The items in this table is what can be dropped by the present, The number is the
   </tr>
 </table>
 
+### Planned Features
+* Custom Drops
+* More Colors
+* Mod Support
+
