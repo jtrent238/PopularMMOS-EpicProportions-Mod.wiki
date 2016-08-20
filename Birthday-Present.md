@@ -2,7 +2,7 @@ This item is not craftable, it can only be obtained from [naturally generated ch
 
 ![](http://puu.sh/qgWJe/44826f13de.png)
 ![](http://puu.sh/qgWKc/98411c54c2.png)
-
+![](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/gh-pages/images/2016-08-19_21.55.47.png?raw=true)
 ### Drop Table
 The items in this table is what can be dropped by the present, The number is the maximum of that item dropped.
 <table>
