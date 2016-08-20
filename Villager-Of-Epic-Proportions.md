@@ -1,4 +1,4 @@
-This is a villager that will trade for items from the mod. Currently the only way to get [Sword Of EpicProportions Part 1](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Sword-Of-EpicProportions-Part-1). These trades are also the same for the NPC [jtrent238](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/jtrent238).
+This is a villager that will trade for items from the mod. Currently the only way to get [Sword Of EpicProportions Part 1](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Sword-Of-Epic-Proportions#part-1). These trades are also the same for the NPC [jtrent238](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/jtrent238).
 
 ## Current Texture
 ![](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/gh-pages/images/item_icons/Spawn%20Villager%20Of%20EpicPropotions%20%5BWIP%5D.png?raw=true)
