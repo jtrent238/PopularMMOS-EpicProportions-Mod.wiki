@@ -12,6 +12,7 @@
 * [FuriousDestroyer's Shovel](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Shovel)
 * [FuriousDestroyer's Hoe](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Hoe)
 * [FuriousDestroyer's Armor](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Armor)
+* [FuriousDestroyer's Gun](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Gun)
 
 # [SuperGirlyGamer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen-(SuperGirlyGamer))
 * [SuperGirlyGamer's Ingot](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Ingot)
@@ -27,6 +28,7 @@
 * [SuperGirlyGamer's Shovel](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Shovel)
 * [SuperGirlyGamer's Hoe](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Hoe)
 * [SuperGirlyGamer's Armor](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Armor)
+* [SuperGirlyGamer's Gun](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Gun)
 
 
 # Misc
