@@ -74,4 +74,5 @@ The items in this table is what can be dropped by the present, The number is the
 * Custom Drops
 * More Colors
 * Mod Support
+* [Its Own Mod](http://www.planetminecraft.com/blog/coming-soon-birthday-mod/)
 
