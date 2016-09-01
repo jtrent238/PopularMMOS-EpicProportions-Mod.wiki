@@ -46,6 +46,19 @@ item.itemModInfo.name=Mod Information
 item.itemPickOfEpicProportions_Part1.name=Pickaxe Of Epic Proportions Part 1
 item.itemPickOfEpicProportions_Part2.name=Pickaxe Of Epic Proportions Part 2
 item.itemPickOfEpicProportions_Part3.name=Pickaxe Of Epic Proportions Part 3
+item.itemPatWellPlacer.name=FuriousDestroyer Well
+item.itemJenWellPlacer.name=SuperGirlyGamer Well
+item.itemPatGun.name=FuriousDestroyer Gun
+item.itemJenGun.name=SuperGirlyGamer Gun
+item.itemBirthdayPresent_Green.name=Birthday Present
+item.itemShovelOfEpicProportions_Part1.name=Shovel Of Epic Proportions Part 1 
+item.itemShovelOfEpicProportions_Part2.name=Shovel Of Epic Proportions Part 2
+item.itemShovelOfEpicProportions_Part3.name=Shovel Of Epic Proportions Part 3
+item.itemTNTLauncher.name=TNT Launcher
+item.itemPatTNTLauncher.name=FuriousDestroyer TNT Launcher
+item.itemTrollTNTLauncher.name=Troll TNT Launcher
+item.itemFartBombLauncher.name=Fart Bomb Launcher
+item.itemNukeLauncher.name=Nuke Launcher
 
 	/Weapons & Tools
 item.itemPatSword.name=FuriousDestroyer's Sword
@@ -148,6 +161,8 @@ tile.blockFlowerPinkHeart.name=Pink Heart Flower
 tile.blockFlowerRainbow.name=Rainbow Flower
 tile.blockFlowerLove.name=Love Flower
 tile.blockFlowerChocolate.name=Chocolate Flower
+tile.blockBirthdayPresent_Green.name=Birthday Present
+tile.BlockNuke.name=Nuke
 
 //Entitys
 entity.EntityBomby.name=Bomby
@@ -230,6 +245,18 @@ achievement.jenarmor_super.desc=
 	/Sword Of Epic Proportions
 achievement.swordofepicproportions=Sword Of Epic Propotions
 achievement.swordofepicproportions.desc=Craft The Sword Of Epic Propotions
+	/Pickaxe Of Epic Proportions
+achievement.pickaxeofepicproportions=Pickaxe Of Epic Propotions
+achievement.pickaxeofepicproportions.desc=Craft The Pickaxe Of Epic Propotions
+	/Axe Of Epic Proportions
+achievement.axeofepicproportions=Axe Of Epic Propotions
+achievement.axeofepicproportions.desc=Craft The Axe Of Epic Propotions
+	/Shovel Of Epic Proportions
+achievement.shovelofepicproportions=Shovel Of Epic Propotions
+achievement.shovelofepicproportions.desc=Craft The Shovel Of Epic Propotions
+	/Hoe Of Epic Proportions
+achievement.hoeofepicproportions=Hoe Of Epic Propotions
+achievement.hoeofepicproportions.desc=Craft The Hoe Of Epic Propotions
 
 //Stats
 stat.presentsbroken=Nunber Of Presents Opened
@@ -241,10 +268,22 @@ tooltip.epicproportionsmod.itemSwordOfEpicProportions_Part_1=Combine with other 
 tooltip.epicproportionsmod.itemSwordOfEpicProportions_Part_2=The Sword of EpicPropotions
 tooltip.epicproportionsmod.itemPickOfEpicProportions_Part_1=Combine with other Parts to make 
 tooltip.epicproportionsmod.itemPickOfEpicProportions_Part_2=The Pickaxe of EpicPropotions
+tooltip.epicproportionsmod.itemShovelOfEpicProportions_Part_1=Combine with other Parts to make 
+tooltip.epicproportionsmod.itemShovelOfEpicProportions_Part_2=The Shovel of EpicPropotions
+
 
 tooltip.epicproportionsmod.itemSwordOfEpicProportions.captiancookie.no=Do not give to Captian Cookie!!!
 tooltip.epicproportionsmod.itemBirthdayPresent.bday=Happy Birtday!
 tooltip.epicproportionsmod.itemBirthdayPresent.inside=I wonder what could be inside?
+tooltip.epicproportionsmod.itemBirthdayPresent_Green.bday=Happy Birtday!
+tooltip.epicproportionsmod.itemBirthdayPresent_Green.inside=I wonder what could be inside?
+tooltip.epicproportionsmod.itemPatGun.ammotype=Consumes FuriousDestroyer Arrow
+tooltip.epicproportionsmod.itemJenGun.ammotype=Consumes SuperGirlyGamer Arrow
+tooltip.epicproportionsmod.itemTNTLauncher.ammotype=Consumes TNT
+tooltip.epicproportionsmod.itemPatTNTLauncher.ammotype=Consumes FuriousDestroyer TNT
+tooltip.epicproportionsmod.itemTrollTNTLauncher.ammotype=Consumes Troll TNT
+tooltip.epicproportionsmod.itemFartBombLauncher.ammotype=Consumes Fart Bomb
+tooltip.epicproportionsmod.itemNukeLauncher.ammotype=Consumes Nuke
 
 	/Pat Chest Warning
 tooltip.epicproportionsmod.blockPatChest.Warning.noinventory.0=****************WARNING************************
@@ -268,5 +307,4 @@ tooltip.epicproportionsmod.blockJenChest.Warning.noinventory.6=*****************
 itemGroup.EpicProportionsMod=jtrent238's Epic Proportions Mod
 
 //Misc
-com.jtrent238.epicproportions.lib.LogHelper=Epic Proportions Mod Log
-----
+com.jtrent238.epicproportions.lib.LogHelper=Epic Proportions Mod Log----
