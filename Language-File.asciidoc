@@ -4,6 +4,16 @@ The Language file can be a bit confusing to understand as that not everything is
 
 * https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/master/src/main/resources/assets/epicproportionsmod/lang/en_US.lang/[en_US.lang] | https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/raw/master/src/main/resources/assets/epicproportionsmod/lang/en_US.lang[Raw]
 
+* https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/master/src/main/resources/assets/epicproportionsmod/lang/es_ES.lang/[es_ES.lang] | https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/raw/master/src/main/resources/assets/epicproportionsmod/lang/es_ES.lang[Raw]
+* https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/master/src/main/resources/assets/epicproportionsmod/lang/ga_IE.lang/[ga_IE.lang] | https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/raw/master/src/main/resources/assets/epicproportionsmod/lang/ga_IE.lang[Raw]
+* https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/master/src/main/resources/assets/epicproportionsmod/lang/fr_FR.lang/[fr_FR.lang] | https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/raw/master/src/main/resources/assets/epicproportionsmod/lang/fr_FR.lang[Raw]
+* https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/master/src/main/resources/assets/epicproportionsmod/lang/sk_SK.lang/[sk_SK.lang] | https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/raw/master/src/main/resources/assets/epicproportionsmod/lang/sk_SK.lang[Raw]
+* https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/master/src/main/resources/assets/epicproportionsmod/lang/ru_RU.lang/[ru_RU.lang] | https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/raw/master/src/main/resources/assets/epicproportionsmod/lang/ru_RU.lang[Raw]
+* https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/master/src/main/resources/assets/epicproportionsmod/lang/pl_PL.lang/[pl_PL.lang] | https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/raw/master/src/main/resources/assets/epicproportionsmod/lang/pl_PL.lang[Raw]
+* https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/master/src/main/resources/assets/epicproportionsmod/lang/cs_CZ.lang/[cs_CZ.lang] | https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/raw/master/src/main/resources/assets/epicproportionsmod/lang/cs_CZ.lang[Raw]
+* https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/master/src/main/resources/assets/epicproportionsmod/lang/ar_SA.lang/[ar_SA.lang] | https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/raw/master/src/main/resources/assets/epicproportionsmod/lang/ar_SA.lang[Raw]
+* https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/master/src/main/resources/assets/epicproportionsmod/lang/hu_HU.lang/[hu_HU.lang] | https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/raw/master/src/main/resources/assets/epicproportionsmod/lang/hu_HU.lang[Raw]
+
 
 ***
 Lang File [en_US.lang]
