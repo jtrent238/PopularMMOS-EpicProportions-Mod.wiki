@@ -307,4 +307,5 @@ tooltip.epicproportionsmod.blockJenChest.Warning.noinventory.6=*****************
 itemGroup.EpicProportionsMod=jtrent238's Epic Proportions Mod
 
 //Misc
-com.jtrent238.epicproportions.lib.LogHelper=Epic Proportions Mod Log----
+com.jtrent238.epicproportions.lib.LogHelper=Epic Proportions Mod Log
+----
