@@ -29,7 +29,7 @@
 ### Upgraded Boots
 ![](http://puu.sh/q4b3s/b31f05e7d1.png)
 
-The upgraded set When crafted will give enchants to all parts of armor, However if the items are spawned in the items will not be enchanted. This also apply to the Tools. 
+The upgraded set When crafted will give enchants to all parts of armor, however, if the items are spawned in the items will not be enchanted. This also applies to the Tools. 
 List of effects:
 * Unbreaking - 64
 * Aqua Affinity - 64
