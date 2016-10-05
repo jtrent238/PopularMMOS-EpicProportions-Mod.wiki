@@ -1,4 +1,7 @@
-![](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/gh-pages/images/item_icons/SuperGirlyGamer's%20Sword.png?raw=true)
+* Crafting: 2, [SuperGirlyGamer Ingots](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Ingot); 1, stick.
+* Attack Damage: 7
+
+
 
 
 ![](http://puu.sh/qhKlt/c057d3b406.png)
