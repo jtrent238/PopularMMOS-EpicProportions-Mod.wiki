@@ -51,14 +51,20 @@
 * [Villager Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Villager-Of-Epic-Proportions)
 
 #### Items
+* [Axe Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Axe-Of-Epic-Proportions)
 * [Birthday Present](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Birthday-Present)
+* [Hoe Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Hoe-Of-Epic-Proportions)
+* [Joke Book](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Joke-Book)
+* [Launchers](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Launchers)
 * [Pickaxe Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Pickaxe-Of-Epic-Proportions)
+* [Shovel Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Shovel-Of-Epic-Proportions)
 * [Sword Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Sword-Of-Epic-Proportions)
 
 #### Blocks
 * [Birthday Present](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Birthday-Present)
 * [Fart Bomb](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Fart-Bomb)
 * [Flowers](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Flowers)
+* [Nuke](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Nuke)
 
 #### Structures
 * [Bomby Structure](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Bomby-Structure)
