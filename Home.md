@@ -9,3 +9,5 @@ I am working very hard on this mod making all the textures, models ,editing and 
 
 
 <a href="http://www.planetminecraft.com/mod/popularmmos-epicproportions-mod-season-9/" title="PopularMMOS EpicProportions Mod [Season 9] Minecraft Mod"><br /><img src="http://www.planetminecraft.com/files/resource_media/screenshot/1627/7609de8af-110333696_thumb.jpg" alt="PopularMMOS EpicProportions Mod [Season 9]" border="0"/><br/>View PopularMMOS EpicProportions Mod [Season 9]</a>
+
+## [What's Next?](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Coming-Soon)
