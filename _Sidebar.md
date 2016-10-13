@@ -34,6 +34,7 @@
 
 
 # Misc
+* [Coming Soon](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Coming-Soon)
 * [Config File](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Config-File)
 * [F.A.Q.](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FAQ)
 * [Language File](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Language-File)
