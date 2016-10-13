@@ -66,6 +66,7 @@
 * [Fart Bomb](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Fart-Bomb)
 * [Flowers](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Flowers)
 * [Nuke](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Nuke)
+* [Statues](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Statues)
 
 #### Structures
 * [Bomby Structure](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Bomby-Structure)
