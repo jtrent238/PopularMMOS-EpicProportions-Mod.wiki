@@ -81,6 +81,7 @@
 - Added Captian Cooke Little Statue
 - Added SuperGirlyGamer Golem
 - Added FuriousDestroyer Golem
+- Added Evil Captian Cookie
 - Fixed Onjoin Info Text
 - Fixed "Welcome To Epic Proportions" Achevement
 - Removed the crafting recipe for TNT Sword
