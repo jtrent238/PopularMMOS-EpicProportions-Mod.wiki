@@ -61,6 +61,7 @@
 * [Launchers](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Launchers)
 * [Pickaxe Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Pickaxe-Of-Epic-Proportions)
 * [Shovel Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Shovel-Of-Epic-Proportions)
+* [Statues](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Statues)
 * [Sword Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Sword-Of-Epic-Proportions)
 
 #### Blocks
