@@ -82,6 +82,7 @@
 - Added SuperGirlyGamer Golem
 - Added FuriousDestroyer Golem
 - Added Evil Captian Cookie
+- Added Mod Support For Tinkers Construct
 - Fixed Onjoin Info Text
 - Fixed "Welcome To Epic Proportions" Achevement
 - Removed the crafting recipe for TNT Sword
