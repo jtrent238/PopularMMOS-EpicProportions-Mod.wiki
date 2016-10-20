@@ -6,3 +6,5 @@
 
 
 # How do I Submit a Crash Report?
+* Paste your Crash Report to [](https://gist.github.com/), and Create an Issue with a link to the Crash Report.
+* For an example click [here](https://gist.github.com/jtrent238/23cdb252c219bb69074ba61487cf5d50).
