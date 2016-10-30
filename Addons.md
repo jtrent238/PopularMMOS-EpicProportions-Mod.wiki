@@ -1,2 +1,2 @@
-## [Halloween Addon](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Halloween-Addon) --- [Download](http://www.planetminecraft.com/mod/popularmmos-epicproportions-mod---halloween-addon/)
+## [Halloween Addon](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Halloween-Addon) --- [Download](http://bit.ly/2e6kbdK)
 Epic Proportions has got some Halloween action going on here.
