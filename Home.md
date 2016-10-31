@@ -12,4 +12,6 @@ I am working very hard on this mod making all the textures, models ,editing and 
 
 ## [What's Next?](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Coming-Soon)
 
+## [Addons](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Addons)
+
 ## [All Downloads](https://jtrent238.github.io/PopularMMOS-EpicProportions-Mod/)
