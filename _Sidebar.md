@@ -7,6 +7,7 @@
 * [FuriousDestroyer's Axe](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Axe)
 * [FuriousDestroyer's PickAxe](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-PickAxe)
 * [FuriousDestroyer's Block](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Block)
+* [FuriousDestroyer's Meat](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Meat)
 * [FuriousDestroyer Ore](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer-Ore)
 * [FuriousDestroyer TNT](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer-TNT)
 * [FuriousDestroyer's Staff](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Staff)
@@ -23,6 +24,7 @@
 * [SuperGirlyGamer's Bow](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Bow)
 * [SuperGirlyGamer's Sword](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Sword)
 * [SuperGirlyGamer's Axe](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Axe)
+* [SuperGirlyGamer's Meat](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Meat
 * [SuperGirlyGamer's PickAxe](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-PickAxe)
 * [SuperGirlyGamer's Block](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Block)
 * [SuperGirlyGamer Ore](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer-Ore)
