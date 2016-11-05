@@ -56,6 +56,17 @@ The items in this table is what can be dropped by the present, The number is the
     <td>1</td>
     <td>100%</td>
   </tr>
+ <tr>
+    <td>Spooky Ingot <a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Halloween-Addon">[Add-on]</a></td>
+    <td>1</td>
+    <td>1</td>
+    <td>100%</td>
+  </tr> <tr>
+    <td>Spooky Essence <a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Halloween-Addon">[Add-on]</a></td>
+    <td>1</td>
+    <td>1</td>
+    <td>100%</td>
+  </tr>
   <tr>
     <td>Diamond</td>
     <td>1</td>
