@@ -6,3 +6,9 @@
 
 ## Can I make my own Addon?
    * Yes!
+
+## Can I edit this wiki?
+   * [Yes!](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki#please-edit-this-wiki-if)
+
+## Where can I make suggestions for the mod?
+   * Just [Click here](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/issues/new?title=[Suggestion]&body=).
