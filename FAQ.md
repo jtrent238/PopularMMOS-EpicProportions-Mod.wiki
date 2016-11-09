@@ -7,6 +7,9 @@
 ## Can I make my own Addon?
    * Yes!
 
+## If I make an Addon can I post it on [Planet Minecraft](http://www.planetminecraft.com/)?
+   * Yes, as long as it follows the [Mod Submission Rules](http://www.planetminecraft.com/rules/#modifications).
+
 ## Can I edit this wiki?
    * [Yes!](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki#please-edit-this-wiki-if)
 
