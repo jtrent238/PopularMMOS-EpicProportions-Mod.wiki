@@ -2,7 +2,7 @@ Welcome to the (unofficial) PopularMMOS-EpicProportions-Mod wiki!
 
 ***
 
-**Feel free to edit this wiki if:**
+### _**Please edit this wiki if:**_
 * You find any mistakes
 * Missing any information
 * Outdated information
