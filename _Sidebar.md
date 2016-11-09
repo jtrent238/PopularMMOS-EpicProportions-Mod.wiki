@@ -6,6 +6,7 @@
 * [FuriousDestroyer's Arrow](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Arrpw)
 * [FuriousDestroyer's Axe](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Axe)
 * [FuriousDestroyer's PickAxe](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-PickAxe)
+* [FuriousDestroyer Pumpkin](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer-Punpkin)
 * [FuriousDestroyer's Block](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Block)
 * [FuriousDestroyer's Meat](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Meat)
 * [FuriousDestroyer Ore](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer-Ore)
@@ -26,15 +27,16 @@
 * [SuperGirlyGamer's Axe](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Axe)
 * [SuperGirlyGamer's Meat](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamers's-Meat)
 * [SuperGirlyGamer's PickAxe](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-PickAxe)
+* [SuperGirlyGamer Pumpkin](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer-Punpkin)
 * [SuperGirlyGamer's Block](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Block)
 * [SuperGirlyGamer Ore](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer-Ore)
-* [Jen's Lips](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/jen's-Lips)
 * [SuperGirlyGamer's Staff](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Staff)
 * [SuperGirlyGamer's Shovel](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Shovel)
 * [SuperGirlyGamer's Hoe](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Hoe)
 * [SuperGirlyGamer's Armor](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Armor)
 * [SuperGirlyGamer's Gun](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Gun)
 * [SuperGirlyGamer's Well](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Well)
+* [Jen's Lips](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/jen's-Lips)
 
 
 # Misc
