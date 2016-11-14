@@ -12,3 +12,6 @@
 
 ## Where can I make suggestions for the mod?
    * Just [Click here](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/issues/new?title=[Suggestion]&body=).
+
+## Does this mod work on servers?
+   * Yes, this mod works on servers. See [All Versions](https://jtrent238.github.io/PopularMMOS-EpicProportions-Mod/) to see if your version is compatible.
