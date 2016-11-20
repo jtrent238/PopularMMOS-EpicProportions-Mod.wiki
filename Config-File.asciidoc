@@ -1,5 +1,12 @@
-The Config file is still [WIP] and does not currently work, but here is what is currently looks like. It can be found in the config folder as *_epicproportionsmod.cfg_*.
+The Config file is still [WIP] and only some of the tweaks work, but here is what is currently looks like. It can be found in the config folder as *_epicproportionsmod.cfg_*.
 
+The following tweaks *DO WORK*, they are self explanatory:
+[source,cfg]
+----
+B:"Enable Super FuriousDestroyer Armor"=true
+B:"Enable Super SuperGirlyGamer Armor"=true
+B:"Enable Sword of Epic Proportions"=true
+----
 Config File
 [source,cfg]
 ----
