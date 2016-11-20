@@ -85,5 +85,6 @@
 #### Structures
 * [Bomby Structure](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Bomby-Structure)
 * [House Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/House-Of-Epic-Proportions)
+* [Mega Birthday Present](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Mega-Birthday-Present)
 * [TNT Castle](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/TNT-Castle)
 * [TNT Sword](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/TNT-Sword)
