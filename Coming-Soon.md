@@ -1,3 +1,10 @@
 #Epic Proportions Mod Coming Soon ChangeLog
 
-### Nothing Coming Soon Right Now, However You Can [See What Came in Version 1.2.7.5](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/tag/1.2.7.5).
+### Coming in [1.2.8.5](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/tag/1.2.8.5).
+
+- Added Christmas Addon
+- Added Candy Cane (Christmas Addon)
+- Added Candy Cane Ingot (Christmas Addon)
+- Added So when given Captian Cookie SOEP Evil CC Spawns
+- Added Mod Info File (Generates on game run)
+- Added Mega Birthday Present
