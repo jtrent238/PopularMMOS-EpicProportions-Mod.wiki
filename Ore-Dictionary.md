@@ -9,22 +9,22 @@ This is how things are registered in the Forge Ore Dictionary.
   <tr>
     <td> <a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Ingot">FuriousDestroyer Ingot</a></td>
     <td>"ingotPat"</td>
-    <td>NO</td>
+    <td>N/A</td>
   </tr>
   <tr>
     <td><a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Ingot">SuperGirlyGamer Ingot</a></td>
     <td>"ingotJen"</td>
-    <td>NO</td>
+    <td>N/A</td>
   </tr>
   <tr>
     <td><a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer-Ore">FuriousDestroyer Ore</a></td>
     <td>"orePat"</td>
-    <td>NO</td>
+    <td>N/A</td>
   </tr>
   <tr>
     <td><a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer-Ore">SuperGirlyGamer Ore</a></td>
     <td>"oreJen"</td>
-    <td>NO</td>
+    <td>N/A</td>
   </tr>
   <tr>
     <td>Spooky Ingot</td>
