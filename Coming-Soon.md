@@ -1,6 +1,6 @@
 #Epic Proportions Mod Coming Soon ChangeLog
 
-### Coming in [1.2.8.5](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/tag/1.2.8.5).
+### Coming in [1.3.7.5](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/tag/1.3.7.5).
 
 - Added Christmas Addon
 - Added Candy Cane (Christmas Addon)
