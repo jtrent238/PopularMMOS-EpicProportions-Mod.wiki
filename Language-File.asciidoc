@@ -43,7 +43,7 @@ item.itemPatStar.name=FuriousDestroyer Star
 item.itemEpicProportionsStar.name=Epic Proportions Star
 item.itemTNTSwordPlacer.name=TNT Sword
 item.itemBirthdayPresent.name=Birthday Present
-item.itemHouseOfEpicProportionsPlacer.name=House Of Epic Proportions [WIP]
+item.itemHouseOfEpicProportionsPlacer.name=House Of Epic Proportions
 item.itemBombyStructurePlacer.name=Bomby Structure
 item.itemJensHoleStructurePlacer_1.name=Jen's Hole 1 [WIP]
 item.itemJensHoleStructurePlacer_2.name=Jen's Hole 2 [WIP]
@@ -91,6 +91,15 @@ item.itembombyStatue.name=Bomby Statue
 item.itemkittyStatue.name=Kitty Statue
 item.itemsparkyStatue.name=Sparky Statue
 item.itemCaptianCookieLittleStatue.name=Captian Cookie Little Statue
+item.ItemPatCake.name=FuriousDestroyer Cake
+item.ItemJenCake.name=SuperGirlyGamer Cake
+item.ItemMegaBirthdayPresentPlacer.name=Mega Birthday Present
+item.ItemPatBucket.name=FuriousDestroyer Bucket
+item.ItemPatBucket_water.name=FuriousDestroyer Bucket of Water
+item.ItemPatBucket_lava.name=FuriousDestroyer Bucket of Lava
+item.ItemJenBucket.name=SuperGirlyGamer Bucket
+item.ItemJenBucket_water.name=SuperGirlyGamer Bucket of Water
+item.ItemJenBucket_lava.name=SuperGirlyGamer Bucket of Lava
 
 	/Weapons & Tools
 item.itemPatSword.name=FuriousDestroyer's Sword
@@ -176,6 +185,7 @@ item.itemSpawnPatVillager.name=Spawn FuriousDestroyer Villager [WIP]
 item.itemSpawnJenVillager.name=Spawn SuperGirlyGamer Villager [WIP]
 item.itemSpawnJenGolem.name=Spawn SuperGirlyGamer Golem
 item.itemSpawnPatGolem.name=Spawn FuriousDestroyer Golem
+item.itemSpawnCaptianCookie_Evil.name=Spawn Evil Captian Cookie [WIP]
 
 //Blocks
 tile.blockFartBomb.name=Fart Bomb
@@ -196,10 +206,16 @@ tile.blockFlowerLove.name=Love Flower
 tile.blockFlowerChocolate.name=Chocolate Flower
 tile.blockBirthdayPresent_Green.name=Birthday Present
 tile.BlockNuke.name=Nuke
+tile.BlockPumpkinPat.name=FuriousDestroyer Pumpkin
+tile.BlockPumpkinPat_lit.name=FuriousDestroyer Jack o'Lantern
+tile.BlockPumpkinJen.name=SuperGirlyGamer Pumpkin
+tile.BlockPumpkinJen_lit.name=SuperGirlyGamer Jack o'Lantern
 tile.BlockPatStatue.name=FuriousDestroyer Statue
 tile.BlockJenStatue.name=SuperGirlyGamer Statue
 tile.BlockCaptianCookieStatue.name=Captain Cookie Statue
 tile.BlockSparkyStatue.name=Sparky Statue
+tile.BlockPatCake.name=FuriousDestroyer Cake
+tile.BlockJenCake.name=SuperGirlyGamer Cake
 
 //Entitys
 entity.EntityBomby.name=Bomby
@@ -310,9 +326,9 @@ tooltip.epicproportionsmod.itemShovelOfEpicProportions_Part_2=The Shovel of Epic
 
 
 tooltip.epicproportionsmod.itemSwordOfEpicProportions.captiancookie.no=Do not give to Captian Cookie!!!
-tooltip.epicproportionsmod.itemBirthdayPresent.bday=Happy Birtday!
+tooltip.epicproportionsmod.itemBirthdayPresent.bday=Happy Birthday!
 tooltip.epicproportionsmod.itemBirthdayPresent.inside=I wonder what could be inside?
-tooltip.epicproportionsmod.itemBirthdayPresent_Green.bday=Happy Birtday!
+tooltip.epicproportionsmod.itemBirthdayPresent_Green.bday=Happy Birthday!
 tooltip.epicproportionsmod.itemBirthdayPresent_Green.inside=I wonder what could be inside?
 tooltip.epicproportionsmod.itemPatGun.ammotype=Consumes FuriousDestroyer Arrow
 tooltip.epicproportionsmod.itemJenGun.ammotype=Consumes SuperGirlyGamer Arrow
@@ -321,6 +337,9 @@ tooltip.epicproportionsmod.itemPatTNTLauncher.ammotype=Consumes FuriousDestroyer
 tooltip.epicproportionsmod.itemTrollTNTLauncher.ammotype=Consumes Troll TNT
 tooltip.epicproportionsmod.itemFartBombLauncher.ammotype=Consumes Fart Bomb
 tooltip.epicproportionsmod.itemNukeLauncher.ammotype=Consumes Nuke
+tooltip.epicproportionsmod.ItemMegaBirthdayPresentPlacer.bday=Happy Birthday!
+tooltip.epicproportionsmod.ItemMegaBirthdayPresentPlacer.inside=I wonder what could be inside?
+tooltip.epicproportionsmod.ItemMegaBirthdayPresentPlacer.big=Happy Birthday!
 
 	/Pat Chest Warning
 tooltip.epicproportionsmod.blockPatChest.Warning.noinventory.0=****************WARNING************************
@@ -345,4 +364,5 @@ itemGroup.EpicProportionsMod=jtrent238's Epic Proportions Mod
 
 //Misc
 com.jtrent238.epicproportions.lib.LogHelper=Epic Proportions Mod Log
+commands.modinfo.usage=/modinfo
 ----
