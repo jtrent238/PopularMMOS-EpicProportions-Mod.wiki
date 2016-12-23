@@ -17,7 +17,7 @@
    * Yes, this mod works on servers. See [All Versions](https://jtrent238.github.io/PopularMMOS-EpicProportions-Mod/) to see if your version is compatible.
 
 ## Can you add me to the mod?
-   * No, not this mod however, I can add you to another mod I plan to make in the future.
+   * No, not this mod however, I can add you to another mod I plan to make in the future, one of the following mods.
       * Patron Mod (Must Be A [Patron](https://www.patreon.com/jtrent238) for this mod.)
       * MineTube (A Youtuber with 1,000+ Subs.)
 
