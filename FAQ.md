@@ -15,3 +15,6 @@
 
 ## Does this mod work on servers?
    * Yes, this mod works on servers. See [All Versions](https://jtrent238.github.io/PopularMMOS-EpicProportions-Mod/) to see if your version is compatible.
+
+## Can I use this mod in my mod pack?
+   * Yes, you may use this mod, and all add-ons in your mod pack.
