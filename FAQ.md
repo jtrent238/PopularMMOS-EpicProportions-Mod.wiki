@@ -18,6 +18,8 @@
 
 ## Can you add me to the mod?
    * No, not this mod however, I can add you to another mod I plan to make in the future.
+      * Patron Mod (Must Be A [Patron](https://www.patreon.com/jtrent238) for this mod.)
+      * MineTube (A Youtuber with 1,000+ Subs.)
 
 ## Can I use this mod in my mod pack?
    * Yes, you may use this mod, and all add-ons in your mod pack.
