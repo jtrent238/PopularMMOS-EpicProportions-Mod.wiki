@@ -15,7 +15,7 @@
 ![](http://puu.sh/q4aT2/431778f325.png)
 
 # Upgraded Armor
-![Helm](http://puu.sh/qoVmz/84666f7ab0.png) ![Chest](http://puu.sh/qoVo5/402328fa77.png) ![Leggs](http://puu.sh/qoVp0/d88d56b05f.png) ![Boots](http://puu.sh/qoVpL/53e5d1262e.png)
+![Helm](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/gh-pages/images/item_icons/FuriousDestroyer's%20Helment%20Helment.png?raw=true) ![Chest](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/gh-pages/images/item_icons/FuriousDestroyer's%20Super%20Chestplate.png?raw=true) ![Leggs](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/gh-pages/images/item_icons/FuriousDestroyer's%20Super%20Leggings.png?raw=true) ![Boots](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/gh-pages/images/item_icons/FuriousDestroyer's%20Super%20Boots.png?raw=true)
 
 ### Upgraded Helment
 ![](http://puu.sh/q4aX4/d6d20a32a0.png)
