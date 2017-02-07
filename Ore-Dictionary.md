@@ -36,6 +36,15 @@ This is how things are registered in the Forge Ore Dictionary.
     <td>"oreSpooky"</td>
     <td><a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Halloween-Addon">Halloween</a></td>
   </tr>
+  <tr>
+    <td>Candy Cane</td>
+    <td>"ingotCandyCane"</td>
+    <td><a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Christmas-Addon">Christmas</a></td>
+  </tr>  <tr>
+    <td>Candy Cane Ore</td>
+    <td>"oreCandyCane"</td>
+    <td><a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Christmas-Addon">Christmas</a></td>
+  </tr>
   
  
   </tr>
