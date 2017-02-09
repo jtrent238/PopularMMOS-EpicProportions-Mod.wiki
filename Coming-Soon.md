@@ -1,6 +1,9 @@
 #Epic Proportions Mod Coming Soon ChangeLog
 
-### Nothing Coming Soon Right Now, However You Can See What Came in Version [1.3.7.5](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/tag/1.3.7.5).
+### Coming in [1.3.7.6](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/tag/1.3.7.6).
+- Added WebBrowser
+- Added ChangeLog Command
+- Fixed ModInfo Command Not working
 
 
 ***
