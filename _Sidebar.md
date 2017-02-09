@@ -53,6 +53,7 @@
 * [Mod Showcase World](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Mod-Showcase-World)
 * [Ore Dictionary](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Ore-Dictionary)
 * [Pocket Edition](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Pocket-Edition)
+* [Web Browser](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Web-Browser)
 
 #### Mobs
 
