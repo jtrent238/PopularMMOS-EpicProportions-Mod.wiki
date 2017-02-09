@@ -45,6 +45,7 @@
 * [Addons](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Addons)
 * [Addon API](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Addon-API)
 * [Coming Soon](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Coming-Soon)
+* [Commands](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Commands)
 * [Config File](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Config-File)
 * [F.A.Q.](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FAQ)
 * [Issues](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Issues)
