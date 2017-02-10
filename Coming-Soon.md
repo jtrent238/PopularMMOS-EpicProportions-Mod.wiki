@@ -4,7 +4,7 @@
 - Added WebBrowser
 - Added ChangeLog Command
 - Fixed ModInfo Command Not working
-
+- Fixed Bomby Structure Not Spawning
 
 ***
 
