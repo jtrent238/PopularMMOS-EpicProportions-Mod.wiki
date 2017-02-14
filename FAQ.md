@@ -23,3 +23,6 @@
 
 ## Can I use this mod in my mod pack?
    * Yes, you may use this mod, and all add-ons in your mod pack.
+
+## Help commands not working.
+   * Check the [Wiki](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Commands) for vailid commands.
