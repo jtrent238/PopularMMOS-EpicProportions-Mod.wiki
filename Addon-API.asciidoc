@@ -1,0 +1,57 @@
+The API Has not been Implemented yet, but this page is how it may work.
+
+First, add the following import:
+`import com.jtrent238.epicproportions.api;`
+
+Next, create a new package `com.[yourname].[yourmodid].api.epicproportions`
+
+
+[]
+image::http://puu.sh/u6nqS/400c304127.png[]
+
+
+
+Next, create `package-info.java` and fill in the following information.
+
+[package-info,java]
+----
+/**
+ * 
+ */
+/**
+ * @author trent
+ *
+ */
+@API(owner = "jtrent238", provides = "EpicproportionsModAPI", apiVersion = com.jtrent238.epicproportions.EpicProportionsMod.APIVERSION, addonName = "", addonID = "")
+package com.jtrent238.epicproportions.api;
+
+
+/**
+ * Example From Halloween Addon
+ * @API(owner = "jtrent238", provides = "EpicproportionsModAPI", apiVersion = com.jtrent238.epicproportions.EpicProportionsMod.APIVERSION, addonName = epicproportionsmod_halloween.ADDONNAME, addonID = epicproportionsmod_halloween.ADDONID)
+ **/
+----
+
+
+After you have done that you need to create a new java file `API.java`
+
+[API,java]
+----
+package com.jtrent238.epicproportions.api;
+
+public @interface API {
+
+	String owner();
+
+	String provides();
+
+	String apiVersion();
+
+	String addonName();
+	
+	String addonID();
+}
+----
+
+
+Then you should be able to start modding with the API.
