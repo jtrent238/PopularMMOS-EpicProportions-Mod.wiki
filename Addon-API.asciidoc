@@ -1,9 +1,12 @@
-The API Has not been Implemented yet, but this page is how it may work.
+The API Has not been Implemented yet, but this page is how it may work, it is work in progress.
+
+
+= Setup
 
 First, add the following import:
-`import com.jtrent238.epicproportions.api;`
+*`import com.jtrent238.epicproportions.api;`*
 
-Next, create a new package `com.[yourname].[yourmodid].api.epicproportions`
+Next, create a new package *`com.[yourname].[yourmodid].api.epicproportions`*
 
 
 []
@@ -11,7 +14,9 @@ image::http://puu.sh/u6nqS/400c304127.png[]
 
 
 
-Next, create `package-info.java` and fill in the following information.
+
+
+Next, create *`package-info.java`* and fill in the following information.
 
 [package-info,java]
 ----
@@ -33,7 +38,9 @@ package com.jtrent238.epicproportions.api;
 ----
 
 
-After you have done that you need to create a new java file `API.java`
+After you have done that you need to create a new java file *`API.java`*
+
+
 
 [API,java]
 ----
