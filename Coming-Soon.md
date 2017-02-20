@@ -1,12 +1,6 @@
 #Epic Proportions Mod Coming Soon ChangeLog
 
-### Coming in [1.3.7.6](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/tag/1.3.7.6).
-- Added WebBrowser
-- Added ChangeLog Command
-- Added Evil Birthday Present
-- Added Birthday Present Tester
-- Fixed ModInfo Command Not working
-- Fixed Bomby Structure Not Spawning
+### Nothing Coming Soon Right Now, However You Can See What Came in Version [1.3.7.6](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/tag/1.3.7.6).
 
 ***
 
