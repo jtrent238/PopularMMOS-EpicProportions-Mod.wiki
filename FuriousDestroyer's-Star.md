@@ -1,6 +1,6 @@
 ![](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/gh-pages/images/item_icons/FuriousDestroyer%20Star.png?raw=true)
 
-Rare crafting material dropped by [FuriousDestroyer]().
+Rare crafting material dropped by [FuriousDestroyer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Pat-(FuriousDestroyer)).
 
 Used to craft the following items:
 * Beacon
