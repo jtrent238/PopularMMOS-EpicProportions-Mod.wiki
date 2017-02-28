@@ -1,4 +1,7 @@
-The API Has not been Implemented yet, but this page is how it may work, it is work in progress.
+*_NOTE:_*
+
+* The API Has not been Implemented yet, but this page is how it may work, it is work in progress.
+* Things on this page *_WILL_* change and that *_NONE_* of this is final.
 
 
 = Setup
