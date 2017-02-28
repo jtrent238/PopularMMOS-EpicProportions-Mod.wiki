@@ -18,6 +18,7 @@
 * [FuriousDestroyer's Armor](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Armor)
 * [FuriousDestroyer's Gun](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Gun)
 * [FuriousDestroyer's Well](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Well)
+* [FuriousDestroyer's Star](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/FuriousDestroyer's-Star)
 
 # [SuperGirlyGamer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen-(SuperGirlyGamer))
 * [SuperGirlyGamer's Apple](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Apple)
@@ -38,6 +39,7 @@
 * [SuperGirlyGamer's Armor](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Armor)
 * [SuperGirlyGamer's Gun](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Gun)
 * [SuperGirlyGamer's Well](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Well)
+* [SuperGirlyGamer's Star](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Star)
 * [Jen's Lips](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/jen's-Lips)
 
 
