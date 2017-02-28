@@ -6,4 +6,5 @@ Used to craft the following items:
 * Beacon
 * [Super SuperGirlyGamer Sword](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Sword#upgraded-sword)
 * [Super SuperGirlyGamer Armor](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Armor#upgraded-armor)
+* [SuperGirlyGamer Wand](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer's-Wand)
 * [EpicProportions Star](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Epic-Proportions-Star)
