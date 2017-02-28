@@ -1,6 +1,6 @@
 ![](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/gh-pages/images/item_icons/SuperGirlyGamer%20Star.png?raw=true)
 
-Rare crafting material dropped by [SuperGirlyGamer]().
+Rare crafting material dropped by [SuperGirlyGamer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen-(SuperGirlyGamer)).
 
 Used to craft the following items:
 * Beacon
