@@ -17,4 +17,4 @@
 
 
 # Where do I get the Mega Birthday Present?
-You get the Mega Birthday Present in the same way as you get the regular [Birthday Present](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Birthday-Present), by finding it in a naturally generated chest.
+You get the Mega Birthday Present in the same way as you get the regular [Birthday Present](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Birthday-Present), by finding it in a [naturally generated chest](http://minecraft.gamepedia.com/Chest#Natural_generation).
