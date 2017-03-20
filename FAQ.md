@@ -26,3 +26,6 @@
 
 ## Help, Why are the commands not working?
    * Check the [Wiki](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Commands) for vailid commands.
+
+## Help, My game keeps crashing.
+   * Submit an [issue](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Issues) with the crash report.
