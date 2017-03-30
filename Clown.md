@@ -2,4 +2,4 @@
 
 ![Clown-Image](https://raw.githubusercontent.com/jtrent238/PopularMMOS-EpicProportions-Mod/e36ecf3671cc8b3769e02df5d395524e31124944/images/2017-03-30_08.42.39.png)
 
-> Texture is Planned to be changed.
+> NOTE: Texture is temporary, and will be changed.
