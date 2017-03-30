@@ -63,6 +63,7 @@
 * [Candy Man](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Candy-Man)
 * [Captain Cookie](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Captain-Cookie)
 * [Captian Cookie Little](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Captain-Cookie-Little)
+* [Clown](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Clown)
 * [Evil Captain Cookie](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Evil-Captain-Cookie)
 * [Fred 2.0](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Fred-2.0)
 * [Golems](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Golems)
