@@ -75,6 +75,7 @@
 #### Items
 * [Axe Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Axe-Of-Epic-Proportions)
 * [Birthday Present](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Birthday-Present)
+* [Circus Coin](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Circus-Coin)
 * [Hoe Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Hoe-Of-Epic-Proportions)
 * [Joke Book](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Joke-Book)
 * [Launchers](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Launchers)
