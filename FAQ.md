@@ -31,4 +31,4 @@
    * Submit an [issue](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Issues) with the crash report.
 
 ## What's Next?
-   * Click [Here](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Coming-Soon) to see what's coming soon.
+   * Click [Here](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Coming-Soon) to see what's coming next.
