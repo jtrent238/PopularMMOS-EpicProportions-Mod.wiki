@@ -17,18 +17,18 @@
    * Yes, this mod works on servers. See [All Versions](https://jtrent238.github.io/PopularMMOS-EpicProportions-Mod/) to see if your version is compatible.
 
 ## Can you add me to the mod?
-   * No, not this mod however, I can add you to another mod I plan to make in the future, one of the following mods.
+   * No, not this mod, however, I can add you to another mod I plan to make in the future, one of the following mods.
       * Patron Mod (Must Be A [Patron](https://www.patreon.com/jtrent238) for this mod.)
       * MineTube (A Youtuber with 1,000+ Subs.[*](http://bit.ly/2hxcjBB))
 
 ## Can I use this mod in my mod pack?
-   * Yes, you may use this mod, and all add-ons in your mod pack.
+   * Yes, you may use this mod and all add-ons in your mod pack.
 
 ## Help, Why are the commands not working?
-   * Check the [Wiki](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Commands) for vailid commands.
+   * Check the [Wiki](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Commands) for valid commands.
 
 ## Help, My game keeps crashing.
    * Submit an [issue](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Issues) with the crash report.
 
 ## What's Next?
-   * Click [Here](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Coming-Soon) to see what's coming next.
+   * Click [Here](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Coming-Soon) to see what's next.
