@@ -1,2 +1,2 @@
-This is dropped by [SuperGirlyGamer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen-(SuperGirlyGamer)), and is used in most crafting recipes for [SuperGirlyGamer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen-(SuperGirlyGamer)).
+This is dropped by [SuperGirlyGamer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen-(SuperGirlyGamer)), or can be smelted from [SuperGirlyGamer Ore](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/SuperGirlyGamer-Ore) and is used in most crafting recipes for [SuperGirlyGamer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen-(SuperGirlyGamer)).
 ![](http://puu.sh/qhJZ9/05c7250826.png)
