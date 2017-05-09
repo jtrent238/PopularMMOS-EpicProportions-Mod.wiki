@@ -58,6 +58,7 @@
 * [Ore Dictionary](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Ore-Dictionary)
 * [Pocket Edition](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Pocket-Edition)
 * [Web Browser](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Web-Browser)
+* [MineTest](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Mine-Test)
 
 #### Mobs
 
