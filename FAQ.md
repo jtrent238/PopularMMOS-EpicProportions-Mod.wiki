@@ -23,6 +23,7 @@
 
 ## Can I use this mod in my mod pack?
    * Yes, you may use this mod and all add-ons in your mod pack.
+   * If you do use it in a mod pack I wouldn't mind checking it out.
 
 ## Help, Why are the commands not working?
    * Check the [Wiki](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Commands) for valid commands.
