@@ -74,6 +74,7 @@
 * [Kitty](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Kitty)
 * [Sparky](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Sparky)
 * [Villager Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Villager-Of-Epic-Proportions)
+* [Lucky Chicken](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Lucky-Chicken)
 
 #### Items
 * [Axe Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Axe-Of-Epic-Proportions)
