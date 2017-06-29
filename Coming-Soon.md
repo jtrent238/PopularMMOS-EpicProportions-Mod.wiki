@@ -1,5 +1,17 @@
 # Epic Proportions Mod Coming Soon ChangeLog
-### Nothing Coming Soon Right Now, However You Can See What Came in Version [1.3.8.9](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/tag/1.3.8.9).
+### Coming in Next Update.
+- Added FuriousDestroyer Log
+- Added FuriousDestroyer Planks
+- Added FuriousDestroyer Leaves
+- Added SuperGirlyGamer Log
+- Added SuperGirlyGamer Planks
+- Added SuperGirlyGamer Leaves
+- Added Lucky Chicken
+- Added Lucky Egg
+- Added PopularMMOS Full Intro CD
+- Added PopularMMOS Intro CD
+- Added A Piece of Paper [Credit: Ertyez] CD
+- Fixed Captian Cookie CD Not Working
 
 ***
 
