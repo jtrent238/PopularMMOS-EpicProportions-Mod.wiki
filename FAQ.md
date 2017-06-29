@@ -3,6 +3,7 @@
 
 ## Help, Addon crashed my game and I have the main mod installed!
    * Check the version of the main mod. 
+   * Christmas Addon **_Currently_** will crash if it is running on a server. [Crash report](https://openeye.openmods.info/crashes/6bd912b597793e3bbe7f43ce81c78c49)
 
 ## Can I make my own Addon?
    * Yes!
@@ -15,6 +16,7 @@
 
 ## Does this mod work on servers?
    * Yes, this mod works on servers. See [All Versions](https://jtrent238.github.io/PopularMMOS-EpicProportions-Mod/) to see if your version is compatible.
+   * Christmas Addon **_Currently_** will crash if it is running on a server. [Crash report](https://openeye.openmods.info/crashes/6bd912b597793e3bbe7f43ce81c78c49)
 
 ## Can you add me to the mod?
    * No, not this mod, however, I can add you to another mod I plan to make in the future, one of the following mods.
