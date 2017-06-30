@@ -6,12 +6,20 @@
 - Added SuperGirlyGamer Log
 - Added SuperGirlyGamer Planks
 - Added SuperGirlyGamer Leaves
+- Added FuriousDestroyer Biome
+- Added SuperGirlyGamer Biome
+- Added EpicProportions Dimension
 - Added Lucky Chicken
 - Added Lucky Egg
 - Added PopularMMOS Full Intro CD
 - Added PopularMMOS Intro CD
 - Added A Piece of Paper [Credit: Ertyez] CD
 - Fixed Captian Cookie CD Not Working
+- Fixed Bomby Structure Spawning Underground
+- Fixed FuriousDestroyer Well Not Generating
+- Fixed SuperGirlyGamer Well Not Generating
+- Fixed House Of Epic Proportions Not Generating
+
 
 ***
 
