@@ -69,6 +69,6 @@ Then you should be able to start modding with the API.
 
 
 ### Mod References:
-* [item.csv]()
-* [block.csv]()
-* [biome.csv]()
+* [item.csv](https://drive.google.com/open?id=0By7QSIn0VWOcUzdvYmg5N2xnUkk)
+* [block.csv](https://drive.google.com/open?id=0By7QSIn0VWOcZzBBTkNZVHNhRGM)
+* [biome.csv](https://drive.google.com/open?id=0By7QSIn0VWOcRFkyXzVCa0tOMjQ)
