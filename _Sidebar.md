@@ -55,6 +55,7 @@
 * [Language File](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Language-File)
 * [Mod Showcases](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Mod-Showcases)
 * [Mod Showcase World](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Mod-Showcase-World)
+* [Mod Support](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Mod-Support)
 * [Ore Dictionary](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Ore-Dictionary)
 * [Pocket Edition](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Pocket-Edition)
 * [Web Browser](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Web-Browser)
