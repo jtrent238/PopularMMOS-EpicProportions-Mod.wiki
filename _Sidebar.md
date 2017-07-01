@@ -95,7 +95,7 @@
 * [Flowers](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Flowers)
 * [Nuke](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Nuke)
 * [Statues](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Statues)
-
+* [Trophies](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/ObsTrophies#epicproportions-trophies)
 #### Structures
 * [Bomby Structure](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Bomby-Structure)
 * [House Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/House-Of-Epic-Proportions)
