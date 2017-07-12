@@ -5,3 +5,6 @@
 # Coming soon in an unspecified version
 * [Addon API](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Addon-API)
 * Fix Evil [Birthday Present](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Birthday-Present) not working
+* Fix [FuriousDestroyer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Pat-(FuriousDestroyer)) Biome
+* Fix [SuperGirlyGamer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen-(SuperGirlyGamer)) Biome
+* Fix EpicProportions Dimension
