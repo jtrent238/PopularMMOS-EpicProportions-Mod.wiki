@@ -35,3 +35,6 @@
 
 ## What's Next?
    * Click [Here](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Coming-Soon) to see what's next.
+
+## How did you make this mod?
+   * I used [Modding Tutorials for 1.7.10](http://lmgtfy.com/?q=Minecraft+1.7.10+Modding+Tutorials).
