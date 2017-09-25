@@ -28,12 +28,12 @@ This is how things are registered in the Forge Ore Dictionary.
   </tr>
   <tr>
     <td>Spooky Ingot</td>
-    <td>"ingotSpooky"</td>
+    <td>"ingot_Spooky"</td>
     <td><a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Halloween-Addon">Halloween</a></td>
   </tr>
   <tr>
     <td>Spooky Ore</td>
-    <td>"oreSpooky"</td>
+    <td>"ore_Spooky"</td>
     <td><a href="https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Halloween-Addon">Halloween</a></td>
   </tr>
   <tr>
