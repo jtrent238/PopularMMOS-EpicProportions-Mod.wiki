@@ -21,7 +21,7 @@
 ## Can you add me to the mod?
    * No, not this mod, however, I can add you to another mod I plan to make in the future, one of the following mods.
       * Patron Mod (Must Be A [Patron](https://www.patreon.com/jtrent238) for this mod.)
-      * MineTube (A Youtuber with 1,000+ Subs.[*](http://bit.ly/2hxcjBB))
+      * [MineTube](https://www.planetminecraft.com/mod/jtrent238-s-youtubers/) (A Youtuber with 1,000+ Subs.[*](http://bit.ly/2hxcjBB))
 
 ## Can I use this mod in my mod pack?
    * Yes, you may use this mod and all add-ons in your mod pack.
