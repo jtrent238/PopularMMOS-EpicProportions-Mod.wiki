@@ -1,8 +1,11 @@
 # EpicProportions Trophies
 
-[ObsTrophies](https://minecraft.curseforge.com/projects/obstrophies) is required to have these trophies.
+[More Trophies](https://www.planetminecraft.com/mod/more-trophies/) and [ObsTrophies](https://minecraft.curseforge.com/projects/obstrophies) is required to have these trophies.
 
-[Download ObsTrophies](https://minecraft.curseforge.com/projects/obstrophies)
+* [Download More Trophies](https://www.planetminecraft.com/mod/more-trophies/)
+
+* [Download ObsTrophies](https://minecraft.curseforge.com/projects/obstrophies)
+
 ![](https://raw.githubusercontent.com/jtrent238/PopularMMOS-EpicProportions-Mod/09959a6e860d3618295c4652cb0e0c48f9f2dfce/images/2017-06-30_21.53.59.png)
 ![](https://raw.githubusercontent.com/jtrent238/PopularMMOS-EpicProportions-Mod/09959a6e860d3618295c4652cb0e0c48f9f2dfce/images/2017-06-30_21.14.57.png)
 
