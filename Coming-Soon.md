@@ -1,14 +1,5 @@
 # Epic Proportions Mod Coming Soon ChangeLog
-### Coming in next update:
-- Removed Trophy Support for ObsTrophies [Now Requires MoreTrophies]
-- Added Cow Halloween Pail [Halloween Addon]
-- Added Spooky Captian Cookie [Halloween Addon]
-- Added Spooky Ingot to OreDictonary [Halloween Addon]
-- Added Halloween Essence [Halloween Addon]
-- Added Halloween Essence Block [Halloween Addon]
-- Added Halloween Essence Ore [Halloween Addon]
-- Added Creepy Block [Halloween Addon]
-- Fixed Spooky Essence Ore Not Generating [Halloween Addon]
+### Nothing Coming Soon Right Now, However You Can See What Came in Version [1.5.8.9](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/tag/1.5.8.9).
 
 ***
 
