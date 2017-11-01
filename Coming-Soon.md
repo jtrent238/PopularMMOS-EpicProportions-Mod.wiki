@@ -13,3 +13,6 @@
 * Fix [FuriousDestroyer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Pat-(FuriousDestroyer)) Biome
 * Fix [SuperGirlyGamer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen-(SuperGirlyGamer)) Biome
 * Fix EpicProportions Dimension
+* Command to list installed addons
+* Command to enable/disable addons
+* Support for other mods
