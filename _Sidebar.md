@@ -90,6 +90,7 @@
 * [Sword Of Epic Proportions](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Sword-Of-Epic-Proportions)
 * [Epic Proportions Star](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Epic-Proportions-Star)
 * [Ninja Star](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Ninja-Star)
+* [Records (Music CD's)](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Records)
 #### Blocks
 * [Birthday Present](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Birthday-Present)
 * [Fart Bomb](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Fart-Bomb)
