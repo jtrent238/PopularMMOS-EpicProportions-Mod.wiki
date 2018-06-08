@@ -3,7 +3,7 @@
 
 ## Help, Addon crashed my game and I have the main mod installed!
    * Check the version of the main mod. 
-   * Christmas Addon **_Currently_** will crash if it is running on a server. [Crash report](https://openeye.openmods.info/crashes/6bd912b597793e3bbe7f43ce81c78c49)
+   * Christmas Addon **_Currently_** will crash if it is running on a server. [Crash report](https://openeye.openmods.info/crashes/6bd912b597793e3bbe7f43ce81c78c49) _**NOTE:**_ Fixed in version [1.5.8.10](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/tag/1.5.8.10).
 
 ## Can I make my own Addon?
    * Yes!
@@ -38,3 +38,6 @@
 
 ## How did you make this mod?
    * I used [Modding Tutorials for 1.7.10](http://lmgtfy.com/?q=Minecraft+1.7.10+Modding+Tutorials). I'm also working on some modding tutorials [here](http://jtrent238.weebly.com/modding-tutorials.html).
+
+## Will you make a mod for other YouTubers?
+   * No, not a separate mod, but I can add them to my [YouTubers Mod](https://github.com/jtrent238/jtrent238-s-YouTuber-Mod).
