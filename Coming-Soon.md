@@ -1,5 +1,5 @@
 # Epic Proportions Mod Coming Soon ChangeLog
-### Nothing Coming Soon Right Now, However You Can See What Came in Version [1.5.8.10](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/tag/1.5.8.10).
+### Nothing Coming Soon Right Now, However You Can See What Came in Version [1.5.8.11](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/tag/1.5.8.11).
 
 ***
 
