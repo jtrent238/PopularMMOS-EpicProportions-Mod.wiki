@@ -16,3 +16,4 @@
 * Command to list installed addons
 * Command to enable/disable addons
 * Support for other mods
+* [FuriousDestroyer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Pat-(FuriousDestroyer)) and [SuperGirlyGamer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen-(SuperGirlyGamer)) Lucky Blocks.
