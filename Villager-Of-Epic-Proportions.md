@@ -2,7 +2,7 @@ This is a villager that will trade for items from the mod. Currently the only wa
 
 ## Current Texture
 ![](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/gh-pages/images/item_icons/Spawn%20Villager%20Of%20EpicPropotions%20%5BWIP%5D.png?raw=true)
-![](https://raw.githubusercontent.com/jtrent238/PopularMMOS-EpicProportions-Mod/a0a30411d330b508fc3190e674da198efa54c999/images/687474703a2f2f7075752e73682f716c6f4a322f343262303961613638622e706e67.png)
+![](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/blob/f59d3ce932538d9794a054c009bea6d871d76f86/images/2018-07-24_20.43.06.png?raw=true)
 
 ## Current Trades
 ![](https://raw.githubusercontent.com/jtrent238/PopularMMOS-EpicProportions-Mod/a0a30411d330b508fc3190e674da198efa54c999/images/687474703a2f2f7075752e73682f716c6f4d682f373461626230613033652e706e67.png)
