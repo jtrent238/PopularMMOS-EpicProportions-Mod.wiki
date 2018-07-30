@@ -1,5 +1,5 @@
 # Epic Proportions Mod Coming Soon ChangeLog
-### Nothing Coming Soon Right Now, However You Can See What Came in Version [1.5.8.11](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/tag/1.5.8.11).
+### Nothing Coming Soon Right Now, However You Can See What Came in Version [1.5.9.11](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/tag/1.5.9.11).
 
 ***
 
@@ -16,4 +16,4 @@
 * Command to list installed addons
 * Command to enable/disable addons
 * Support for other mods
-* [FuriousDestroyer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Pat-(FuriousDestroyer)) and [SuperGirlyGamer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen-(SuperGirlyGamer)) Lucky Blocks.
+* Fix [FuriousDestroyer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Pat-(FuriousDestroyer)) and [SuperGirlyGamer](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Jen-(SuperGirlyGamer)) Lucky Blocks that was added in [1.5.9.11](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/tag/1.5.9.11).
