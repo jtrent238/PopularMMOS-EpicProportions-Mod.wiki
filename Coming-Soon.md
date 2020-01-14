@@ -1,11 +1,10 @@
 # Epic Proportions Mod Coming Soon ChangeLog
-### Nothing Coming Soon Right Now, However You Can See What Came in Version [1.5.9.12](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/tag/1.5.9.12).
+### Nothing Coming Soon Right Now, However You Can See What Came in Version [1.5.9.14](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/tag/1.5.9.14).
 
 ***
 
 # Coming soon in an unspecified version
 * [Addon API](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Addon-API)
-* Scarecrow [(Halloween Addon)](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Addons#halloween-addon-----download)
 * Halloween Pails can hold candy [(Halloween Addon)](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Addons#halloween-addon-----download)
 * More Halloween Pails [(Halloween Addon)](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Addons#halloween-addon-----download)
 * More Candy [(Halloween Addon)](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/wiki/Addons#halloween-addon-----download)
