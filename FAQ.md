@@ -16,7 +16,7 @@
 
 ## Does this mod work on servers?
    * Yes, this mod works on servers. See [All Versions](https://jtrent238.github.io/PopularMMOS-EpicProportions-Mod/) to see if your version is compatible.
-   * Christmas Addon **_Currently_** will crash if it is running on a server. [Crash report](https://openeye.openmods.info/crashes/6bd912b597793e3bbe7f43ce81c78c49)
+   * Christmas Addon **_Currently_** will crash if it is running on a server. [Crash report](https://openeye.openmods.info/crashes/6bd912b597793e3bbe7f43ce81c78c49) _**NOTE:**_ Fixed in version [1.5.8.10](https://github.com/jtrent238/PopularMMOS-EpicProportions-Mod/releases/tag/1.5.8.10).
 
 ## Can you add me to the mod?
    * No, not this mod, however, I can add you to another mod I plan to make in the future, one of the following mods.
